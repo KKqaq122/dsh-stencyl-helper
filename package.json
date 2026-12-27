@@ -1,0 +1,23 @@
+{
+  "name": "dsh-stencyl-helper",
+  "version": "0.1.0",
+  "description": "Stencyl 积木助手：将自然语言需求转换为 Stencyl 4.2.0 中可手动照拖的积木搭建说明。",
+  "type": "module",
+  "license": "MIT",
+  "author": "KKqaq122",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KKqaq122/dsh-stencyl-helper.git"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "kb"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
